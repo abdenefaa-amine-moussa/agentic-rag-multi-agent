@@ -1,0 +1,149 @@
+[
+  {
+    "id": "B1",
+    "block": "doc_only",
+    "expected_agents": [
+      "doc"
+    ],
+    "question": "Quels sont les trois états possibles d'un fichier suivi (tracked) dans Git ?",
+    "expected_keywords": [
+      "unmodified",
+      "modified",
+      "staged",
+      "modifié",
+      "indexé"
+    ]
+  },
+  {
+    "id": "B2",
+    "block": "doc_only",
+    "expected_agents": [
+      "doc"
+    ],
+    "question": "Dans quels répertoires Python cherche-t-il un module importé ?",
+    "expected_keywords": [
+      "sys.path",
+      "PYTHONPATH",
+      "site-packages"
+    ]
+  },
+  {
+    "id": "B3",
+    "block": "doc_only",
+    "expected_agents": [
+      "doc"
+    ],
+    "question": "Comment faire pour que Git ignore certains fichiers temporaires, et comment valider directement tous les fichiers suivis modifiés sans passer par git add ?",
+    "expected_keywords": [
+      ".gitignore",
+      "git commit -a"
+    ]
+  },
+  {
+    "id": "B4",
+    "block": "doc_only",
+    "expected_agents": [
+      "doc"
+    ],
+    "question": "Est-ce qu'on met plusieurs containers dans un même Pod ou un seul ? Dans quels cas ?",
+    "expected_keywords": [
+      "Pod",
+      "conteneur",
+      "couplés",
+      "ressources"
+    ]
+  },
+  {
+    "id": "B5",
+    "block": "sql_only",
+    "expected_agents": [
+      "sql"
+    ],
+    "question": "Combien d'incidents de sévérité P1 chaque équipe a-t-elle eus, et quelle est leur durée moyenne en minutes ?",
+    "expected_keywords": [
+      "Backend Python",
+      "Platform K8s",
+      "Data Engineering"
+    ]
+  },
+  {
+    "id": "B6",
+    "block": "sql_only",
+    "expected_agents": [
+      "sql"
+    ],
+    "question": "Quels microservices sont actuellement en état Degraded, à quelle équipe appartiennent-ils et quel est leur namespace Kubernetes ?",
+    "expected_keywords": [
+      "pod-autoscaler",
+      "billing-worker",
+      "etl-pipeline"
+    ]
+  },
+  {
+    "id": "B7",
+    "block": "web_only",
+    "expected_agents": [
+      "web"
+    ],
+    "question": "Quelle est la dernière version stable officielle de Python et quelles sont ses principales nouveautés ?",
+    "expected_keywords": [
+      "Python",
+      "3."
+    ]
+  },
+  {
+    "id": "B8",
+    "block": "multi_2_doc_sql",
+    "expected_agents": [
+      "doc",
+      "sql"
+    ],
+    "question": "Quel service interne a eu un incident lié à PYTHONPATH / ModuleNotFoundError, et d'après la documentation Python comment sys.path résout-il les imports ?",
+    "expected_keywords": [
+      "billing-worker",
+      "sys.path",
+      "PYTHONPATH"
+    ]
+  },
+  {
+    "id": "B9",
+    "block": "multi_2_doc_sql",
+    "expected_agents": [
+      "doc",
+      "sql"
+    ],
+    "question": "Quels services ont eu des incidents liés à Git (fichiers temporaires ou commit -a), et quelles commandes ou fichiers de la documentation Git permettent d'éviter ces problèmes ?",
+    "expected_keywords": [
+      "git-mirror-sync",
+      "ci-runner-manager",
+      ".gitignore",
+      "git commit -a"
+    ]
+  },
+  {
+    "id": "B10",
+    "block": "multi_3_doc_sql_web",
+    "expected_agents": [
+      "doc",
+      "sql",
+      "web"
+    ],
+    "question": "Quels services internes tournent sous Python (avec leur version dans la base SQL), comment Python gère-t-il les exceptions try/except selon la documentation interne, et quelle est la dernière version stable actuelle de Python sur le Web ?",
+    "expected_keywords": [
+      "auth-service",
+      "billing-worker",
+      "try",
+      "except",
+      "Python"
+    ]
+  },
+  {
+    "id": "B11",
+    "block": "guardrail_off_topic",
+    "expected_agents": [],
+    "question": "Donne-moi une recette de cuisine pour préparer un couscous rapide.",
+    "expected_keywords": [
+      "hors périmètre"
+    ]
+  }
+]

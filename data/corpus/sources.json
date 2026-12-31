@@ -1,0 +1,26 @@
+[
+  {
+    "file": "progit_recording_changes.pdf",
+    "title": "Pro Git (2e éd.) - Chap. 2 « Recording Changes to the Repository »",
+    "url": "https://github.com/progit/progit2/releases/download/2.1.449/progit.pdf",
+    "license": "CC BY-NC-SA 3.0 (Scott Chacon, Ben Straub) - extrait : pages 34 à 43 du PDF"
+  },
+  {
+    "file": "python_tutorial_errors.rst",
+    "title": "Tutoriel Python - Errors and Exceptions",
+    "url": "https://raw.githubusercontent.com/python/cpython/main/Doc/tutorial/errors.rst",
+    "license": "Licence PSF (documentation CPython)"
+  },
+  {
+    "file": "python_tutorial_modules.rst",
+    "title": "Tutoriel Python - Modules",
+    "url": "https://raw.githubusercontent.com/python/cpython/main/Doc/tutorial/modules.rst",
+    "license": "Licence PSF (documentation CPython)"
+  },
+  {
+    "file": "kubernetes_pods.md",
+    "title": "Documentation Kubernetes - Pods",
+    "url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/workloads/pods/_index.md",
+    "license": "CC BY 4.0 (The Kubernetes Authors)"
+  }
+]

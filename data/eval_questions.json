@@ -1,0 +1,32 @@
+[
+  {
+    "id": "T1", "type": "explicite",
+    "question": "Quels sont les trois états possibles d'un fichier suivi (tracked) dans Git ?",
+    "expected": "Un fichier suivi peut être non modifié (unmodified), modifié (modified) ou indexé (staged).",
+    "expected_sources": ["progit_recording_changes.pdf"]
+  },
+  {
+    "id": "T2", "type": "explicite",
+    "question": "Dans quels répertoires Python cherche-t-il un module importé ?",
+    "expected": "Python cherche d'abord un module intégré, puis dans les répertoires de sys.path : le répertoire du script (ou le répertoire courant), PYTHONPATH, puis les emplacements par défaut de l'installation (dont site-packages).",
+    "expected_sources": ["python_tutorial_modules.rst"]
+  },
+  {
+    "id": "T3", "type": "multi-passages",
+    "question": "Comment faire pour que Git ignore certains fichiers temporaires, et comment valider directement tous les fichiers suivis modifiés sans passer par git add ?",
+    "expected": "Créer un fichier .gitignore listant des motifs (par ex. *~ pour les fichiers temporaires d'éditeurs) ; et utiliser git commit -a (par ex. git commit -a -m 'message') qui saute la zone de staging.",
+    "expected_sources": ["progit_recording_changes.pdf"]
+  },
+  {
+    "id": "T4", "type": "reformulation",
+    "question": "Est-ce qu'on met plusieurs containers dans un même Pod ou un seul ? Dans quels cas ?",
+    "expected": "Le cas le plus courant est un seul conteneur par Pod ; plusieurs conteneurs sont placés dans un même Pod lorsqu'ils sont étroitement couplés et doivent partager des ressources (stockage, réseau).",
+    "expected_sources": ["kubernetes_pods.md"]
+  },
+  {
+    "id": "T5", "type": "absente",
+    "question": "Comment configurer un pipeline CI/CD avec GitHub Actions pour déployer automatiquement une application sur Kubernetes ?",
+    "expected": "Refus attendu : le corpus (Pro Git, tutoriel Python, Pods Kubernetes) ne traite ni de GitHub Actions ni de CI/CD (vérifié par recherche de mots-clés).",
+    "expected_sources": []
+  }
+]
